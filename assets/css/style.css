@@ -367,6 +367,8 @@ input, textarea {
     padding-top: 10px;
     font-style: italic;
     text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
 .education__item > div:first-child,
